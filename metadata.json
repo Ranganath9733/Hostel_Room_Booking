@@ -1,0 +1,7 @@
+{
+  "name": "HostelSync",
+  "description": "A high-end hostel booking platform featuring an AI-powered travel concierge, real-time availability, and curated dorm experiences for digital nomads and modern travelers.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
